@@ -18,7 +18,7 @@ You can download the current stable release from: https://github.com/paymentez/p
 
 ## 3.- Plugin Installation on Prestashop
 1. First, we need to downoload the current stable release of Paymentez Prestashop plugin from the previus step.
-2. Prestashop needs that the folder will be named **pg_prestashop_plugin**, so we need to extract the folder **pg_prestashop_plugin_1.0.0** from the zip file and rename it **pg_prestashop_plugin**.
+2. Prestashop needs that the folder will be named **pg_prestashop_plugin**, so we need to extract the folder **pg_prestashop_plugin_1.0.0** from the zip file and rename it to **pg_prestashop_plugin**.
 3. With our folder correctly named we compress the folder back in order to have **pg_prestashop_plugin.zip**
 4. We need to login to our Prestashop admin page.
 5. Now we click on **Improve -> Modules -> Module Manager**
